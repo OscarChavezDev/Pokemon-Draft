@@ -366,9 +366,9 @@ export default function DraftSimulator() {
                       {pd && <img src={pd.image} alt={name} className="w-8 h-8 object-contain" />}
                       <button
                         onClick={() => handleRemoveFavorite(selectedMember, name)}
-                        className="absolute -top-1 -right-1 bg-red-600 rounded-full p-0.5 opacity-0 group-hover/fav:opacity-100 transition-opacity"
+                        className="absolute -top-1 -right-1 z-20 flex h-5 w-5 items-center justify-center rounded-full bg-red-600 text-white shadow opacity-100 transition-opacity sm:opacity-0 sm:group-hover/fav:opacity-100"
                       >
-                        <X className="w-2 h-2" />
+                        <X className="w-3 h-3" />
                       </button>
                     </div>
                   );
@@ -431,9 +431,9 @@ export default function DraftSimulator() {
                     {pokemon && (
                       <button
                         onClick={() => handleRemoveBan('team1', idx)}
-                        className="absolute -top-1 -right-1 bg-red-700 rounded-full p-0.5 opacity-0 group-hover/ban:opacity-100 transition-opacity"
+                        className="absolute -top-1 -right-1 z-20 flex h-5 w-5 items-center justify-center rounded-full bg-red-700 text-white shadow opacity-100 transition-opacity sm:opacity-0 sm:group-hover/ban:opacity-100"
                       >
-                        <X className="w-2.5 h-2.5" />
+                        <X className="w-3 h-3" />
                       </button>
                     )}
                   </div>
@@ -466,9 +466,9 @@ export default function DraftSimulator() {
                       {pokemon && (
                         <button
                           onClick={() => handleRemovePick('team1', idx)}
-                          className="absolute top-0.5 right-0.5 bg-slate-900/80 rounded-full p-0.5 opacity-0 group-hover/pick:opacity-100 transition-opacity"
+                          className="absolute top-0.5 right-0.5 z-20 flex h-5 w-5 items-center justify-center rounded-full bg-slate-950/90 text-white shadow opacity-100 transition-opacity sm:opacity-0 sm:group-hover/pick:opacity-100"
                         >
-                          <X className="w-2.5 h-2.5" />
+                          <X className="w-3 h-3" />
                         </button>
                       )}
                     </div>
@@ -584,9 +584,9 @@ export default function DraftSimulator() {
                     {pokemon && (
                       <button
                         onClick={() => handleRemoveBan('team2', idx)}
-                        className="absolute -top-1 -right-1 bg-red-700 rounded-full p-0.5 opacity-0 group-hover/ban:opacity-100 transition-opacity"
+                        className="absolute -top-1 -right-1 z-20 flex h-5 w-5 items-center justify-center rounded-full bg-red-700 text-white shadow opacity-100 transition-opacity sm:opacity-0 sm:group-hover/ban:opacity-100"
                       >
-                        <X className="w-2.5 h-2.5" />
+                        <X className="w-3 h-3" />
                       </button>
                     )}
                   </div>
@@ -619,9 +619,9 @@ export default function DraftSimulator() {
                       {pokemon && (
                         <button
                           onClick={() => handleRemovePick('team2', idx)}
-                          className="absolute top-0.5 right-0.5 bg-slate-900/80 rounded-full p-0.5 opacity-0 group-hover/pick:opacity-100 transition-opacity"
+                          className="absolute top-0.5 right-0.5 z-20 flex h-5 w-5 items-center justify-center rounded-full bg-slate-950/90 text-white shadow opacity-100 transition-opacity sm:opacity-0 sm:group-hover/pick:opacity-100"
                         >
-                          <X className="w-2.5 h-2.5" />
+                          <X className="w-3 h-3" />
                         </button>
                       )}
                     </div>

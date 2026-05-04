@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="unite-ball" x1="30" y1="250" x2="482" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f26df3" />
+      <stop offset="1" stop-color="#9f32ff" />
+    </linearGradient>
+    <mask id="ball-cutouts">
+      <rect width="512" height="512" fill="white" />
+      <path
+        d="M20 252c41 35 91 62 148 78m176 0c57-16 107-43 148-78"
+        fill="none"
+        stroke="black"
+        stroke-width="18"
+        stroke-linecap="round" />
+      <circle cx="256" cy="336" r="74" fill="black" />
+      <circle cx="256" cy="336" r="45" fill="white" />
+      <circle cx="256" cy="336" r="24" fill="black" />
+      <path
+        d="M276 71c6 1 13 2 19 3m35 12c5 2 10 5 15 8m29 23c23 22 40 49 52 79"
+        fill="none"
+        stroke="black"
+        stroke-width="16"
+        stroke-linecap="round" />
+    </mask>
+  </defs>
+  <circle cx="256" cy="256" r="224" fill="url(#unite-ball)" mask="url(#ball-cutouts)" />
+  <circle cx="256" cy="336" r="74" fill="none" stroke="#000" stroke-width="18" />
+  <circle cx="256" cy="336" r="33" fill="none" stroke="#000" stroke-width="16" />
+</svg>
