@@ -49,7 +49,7 @@ export const POKEMON_DATA = [
   { id: '048', name: 'Empoleon', role: 'Equilibrado', image: `${UNITE_DB_BASE}/Empoleon.png` },
   { id: '049', name: 'Garchomp', role: 'Equilibrado', image: `${UNITE_DB_BASE}/Garchomp.png` },
   { id: '050', name: 'Lucario', role: 'Equilibrado', image: `${UNITE_DB_BASE}/Lucario.png` },
-  { id: '051', name: 'Mega Lucario', role: 'Equilibrado', image: `${UNITE_DB_BASE}/Lucario.png` },
+  { id: '051', name: 'Mega Lucario', role: 'Equilibrado', image: `${UNITE_DB_BASE}/Mega-Lucario.png` },
   { id: '052', name: 'Leafeon', role: 'Agiles', image: `${UNITE_DB_BASE}/Leafeon.png` },
   { id: '053', name: 'Glaceon', role: 'Ofensivo', image: `${UNITE_DB_BASE}/Glaceon.png` },
   { id: '054', name: 'Darkrai', role: 'Agiles', image: `${UNITE_DB_BASE}/Darkrai.png` },
